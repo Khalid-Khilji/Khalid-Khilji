@@ -29,6 +29,7 @@ Final-year I.T. Engineering student at M. H. Saboo Siddik College of Engineering
 - Logistics Committee Member, ACM MHSSCE Student Chapter (2025 – present)
 - Smart India Hackathon 2025 and Webathon 2.0 participant
 - 15+ projects across web development, IoT and data analytics
+- 8 certifications
 
 ## Connect
 
